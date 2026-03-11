@@ -58,7 +58,7 @@ def layout():
                     "Se connecter",
                     id="login-btn",
                     className="btn btn-primary",
-                    style={"width": "100%", "marginTop": "8px", "padding": "11px", "text-align": "center"},
+                    style={"width": "100%", "marginTop": "8px", "padding": "11px"},
                     n_clicks=0,
                 ),
 

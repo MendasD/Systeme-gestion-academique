@@ -1,6 +1,5 @@
 """
-Génère le fichier Excel initial avec des données fictives
-dans un contexte sénégalais (UCAD / ESP).
+Génère le fichier Excel initial avec des données fictives (UCAD / ESP).
 """
 
 import openpyxl
